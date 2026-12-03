@@ -2,7 +2,7 @@
 
 **적의 패턴을 읽고, 회피와 반격으로 돌파하는 소울라이크 액션 게임**
 
-[프로젝트 홈페이지](https://kdw1102.imweb.me/CitadelofOblivion) · [플레이 영상](https://www.youtube.com/watch?v=qGrMPiaB-7g)
+[프로젝트 홈페이지](https://kdw1102.imweb.me/CitadelofOblivion) · [플레이 영상](https://www.youtube.com/watch?v=qGrMPiaB-7g) · [게임 빌드 다운로드](https://naver.me/5T0V8CPG)
 
 [![성채에서 보스와 맞서는 플레이어](https://cdn-optimized.imweb.me/v2/brand/S20260802eaf9fc95f5402/5ea4c0ed-ecc0-4988-a462-b1c217202742)](https://www.youtube.com/watch?v=qGrMPiaB-7g)
 
@@ -141,8 +141,4 @@ KillZone에 의한 사망에서는 최근 지상 위치 기록을 활용합니�
 이 저장소는 **C++ 소스 열람을 위한 포트폴리오 저장소**입니다.
 
 - `Public/`과 `Private/`에 헤더 및 구현 파일이 포함되어 있습니다.
-- 현재 `.uproject`, 빌드 설정 파일, `Config/`, `Content/`는 포함되어 있지 않습니다.
-- 따라서 저장소를 복제하는 것만으로 Unreal Editor에서 빌드하거나 게임을 실행할 수는 없습니다.
 - 블루프린트, Behavior Tree 에셋, UI 및 애니메이션 설정을 포함한 실행 결과는 [플레이 영상](https://www.youtube.com/watch?v=qGrMPiaB-7g)과 [프로젝트 홈페이지](https://kdw1102.imweb.me/CitadelofOblivion)에서 확인할 수 있습니다.
-
-함수 단위 코드 링크는 설명과 코드 위치가 일치하도록 `7cef93c` 커밋을 기준으로 연결했습니다.
